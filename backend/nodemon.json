@@ -1,0 +1,7 @@
+{
+    "ignore": [
+        "repos/*",
+        "repos",
+        "src/repos/*"
+    ]
+}
